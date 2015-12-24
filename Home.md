@@ -35,8 +35,6 @@ This is quick guide to start up some example code.
  and
 
 ```
->cd ../mspsim-emulink
->ant jar
 >java -jar mspsim-emulink.jar firmwares/udp-client.sky 
 >...
 ```
