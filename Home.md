@@ -11,7 +11,8 @@ Radio-sim is a radio-medium simulator intended to hook-up emulators such as MSPS
 ## Running Radio-Sim
 This is quick guide to start up some example code.
 
-1. Start the Main class (Simulator)
+* Start the Main class (Simulator)
+
 ```
 >cd radio-medium
 >ant jar
@@ -19,12 +20,12 @@ This is quick guide to start up some example code.
 ...
 ```
 
-1. Start the test time controller
+* Start the test time controller
 ```
 >java -cp emul8-radio-medium.jar se.sics.emul8.radiomedium.test.TestClient
 ```
 
-1. Start MSPSim Sky mode emulator with firmwares
+* Start MSPSim Sky mode emulator with firmwares
 ```
 >cd ../mspsim-emulink
 >ant jar
