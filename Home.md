@@ -19,12 +19,12 @@ This is quick guide to start up some example code.
 ...
 ```
 
-2. Start the test time controller
+1. Start the test time controller
 ```
 >java -cp emul8-radio-medium.jar se.sics.emul8.radiomedium.test.TestClient
 ```
 
-3. Start MSPSim Sky mode emulator with firmwares
+1. Start MSPSim Sky mode emulator with firmwares
 ```
 >cd ../mspsim-emulink
 >ant jar
