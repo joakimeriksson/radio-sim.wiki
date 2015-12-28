@@ -39,5 +39,6 @@ This is quick guide to start up some example code.
 >...
 ```
 
-
-
+## Running a COOJA csc file
+It is also possible to use the test/load-test.py script to load a COOJA csc file. It will load
+the COOJA simulation file and start Radio-sim and a bunch of MSPSim emulators that connect with the radio-medium simulator. It will also extract the Javascript and run that in a similar way as it is run in COOJA.
